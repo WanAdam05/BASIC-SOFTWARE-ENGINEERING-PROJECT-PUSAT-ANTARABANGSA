@@ -17,8 +17,9 @@ The system also provides a way to monitor each agent's recruitment performance. 
 Overall, the system aims to improve agent management, organise student recruitment activities, monitor agent performance, and ensure a more systematic process for attracting international students to UMT.
 
 2. Group Members and Responsibilities
+
 | No. | Member Name | Matric Number | Role |
-|:---:|---|:---:|---|
+|---|---|---|---|
 | 1 | VARSHAN NAIR A/L NARAYANAN | S87372 | Ketua Pasukan |
 | 2 | DANIAL BIN JALMI SHAFIZAL | S87118 | Ahli |
 | 3 | SAASHWIN RAAJ A/L PRAPU | S86485 | Ahli |
