@@ -18,11 +18,11 @@ Overall, the system aims to improve agent management, organise student recruitme
 
 2. Group Members and Responsibilities
 | No. | Member Name | Matric Number | Role |
-|---|---|---|---|
+|:---:|---|:---:|---|
 | 1 | VARSHAN NAIR A/L NARAYANAN | S87372 | Ketua Pasukan |
 | 2 | DANIAL BIN JALMI SHAFIZAL | S87118 | Ahli |
 | 3 | SAASHWIN RAAJ A/L PRAPU | S86485 | Ahli |
-| 4 | WAN ADAM HARIS BIN WAN YUSOF | S87228 | Ahli (design interface) |
+| 4 | WAN ADAM HARIS BIN WAN YUSOF | S87228 | Ahli (Design Interface) |
 
 Team Collaboration and Shared Responsibilities
 All group members will actively participate in every stage of the project. This includes project planning, functional requirements development, flowchart design, pseudocode preparation, and report writing.
