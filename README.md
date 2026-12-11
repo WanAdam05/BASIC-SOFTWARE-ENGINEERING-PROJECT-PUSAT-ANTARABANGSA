@@ -35,6 +35,6 @@ All members will work collaboratively by sharing ideas, discussing solutions, de
 - introduction/ – System background, introduction, and project objectives.
 - requirements/ – Interviews, Observations, Questionnaires, Document analysis, Photographs of meetings (where permitted, Interview notes, Meeting minutes & Observation records 
 - milestone 1/ – 1.1 Project Background, 1.2 Proposed System Overview & Project Planning (Roles, GitHub & Timeline). 2.1 Stakeholder Identification & Requirement Gathering, 2.2 Functional Requirements & 2.3 Non-Functional Requirements
-- milestone 2/ – 1.1 Use Case Diagram & 1.2 Interface Design
+- milestone 2/ – 1.1 UML Diagram & 1.2 Interface Design
 - report/ – Final project report in PDF format.
 
