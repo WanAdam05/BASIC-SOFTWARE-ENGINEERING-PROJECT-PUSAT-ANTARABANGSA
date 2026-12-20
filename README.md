@@ -21,9 +21,9 @@ Overall, the system aims to improve agent management, organise student recruitme
 | No. | Member Name | Matric Number | Role |
 |---|---|---|---|
 | 1 | VARSHAN NAIR A/L NARAYANAN | S87372 | Project Leader |
-| 2 | DANIAL BIN JALMI SHAFIZAL | S87118 | Requirements Analyst |
+| 2 | WAN ADAM HARIS BIN WAN YUSOF | S87228 | Requirements Analyst |
 | 3 | SAASHWIN RAAJ A/L PRAPU | S86485 | Documentation and Repository Coordinator |
-| 4 | WAN ADAM HARIS BIN WAN YUSOF | S87228 | System Designer |
+| 4 | DANIAL BIN JALMI SHAFIZAL | S87118 | System Designer |
 
 Team Collaboration and Shared Responsibilities
 All group members will actively participate in every stage of the project. This includes project planning, functional requirements development, flowchart design, pseudocode preparation, and report writing.
